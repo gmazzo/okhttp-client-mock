@@ -1,6 +1,6 @@
 [versions]
 java = "11"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 
 [libraries]
 android = { module = "com.google.android:android", version = "4.1.1.4" }
